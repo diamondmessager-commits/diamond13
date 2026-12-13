@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+  <linearGradient id="dma" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#a5f3fc"/></linearGradient>
+  <linearGradient id="dmb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0fbff"/><stop offset="1" stop-color="#67e8f9"/></linearGradient>
+  <linearGradient id="dmc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#67e8f9"/><stop offset="1" stop-color="#22a7e8"/></linearGradient>
+  <linearGradient id="dmd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#7c5cff"/></linearGradient>
+  <linearGradient id="dme" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#4c2fd0"/></linearGradient>
+  <linearGradient id="dmf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#6d4dff"/></linearGradient>
+  <linearGradient id="dmg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3b1fa8"/></linearGradient>
+  <filter id="dmblur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.2"/></filter>
+  <radialGradient id="dmbg" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#1c2140"/><stop offset=".6" stop-color="#0f1226"/><stop offset="1" stop-color="#0b0d12"/></radialGradient>
+  <radialGradient id="dmhalo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#22d3ee" stop-opacity=".45"/><stop offset=".55" stop-color="#7c5cff" stop-opacity=".18"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="64" height="64" rx="14" fill="url(#dmbg)"/>
+<circle cx="32" cy="33" r="28" fill="url(#dmhalo)"/>
+<g transform="translate(32 33.5) scale(0.9) translate(-32 -34.5)">
+  <path d="M6 26 21 12 32 12 43 12 58 26 32 57Z" fill="url(#dmf)" filter="url(#dmblur)" opacity=".75"/>
+  <g stroke-linejoin="round" stroke="#fff" stroke-opacity=".55" stroke-width=".5">
+    <path class="facet" d="M6 26 21 12 19 26Z" fill="url(#dmc)"/>
+    <path class="facet" d="M21 12 32 26 19 26Z" fill="url(#dmb)"/>
+    <path class="facet" d="M21 12 43 12 32 26Z" fill="url(#dma)"/>
+    <path class="facet" d="M43 12 45 26 32 26Z" fill="url(#dmb)" fill-opacity=".92"/>
+    <path class="facet" d="M43 12 58 26 45 26Z" fill="url(#dmd)"/>
+    <path class="facet" d="M6 26 19 26 32 57Z" fill="url(#dmd)"/>
+    <path class="facet" d="M19 26 32 26 32 57Z" fill="url(#dmc)"/>
+    <path class="facet" d="M32 26 45 26 32 57Z" fill="url(#dme)"/>
+    <path class="facet" d="M45 26 58 26 32 57Z" fill="url(#dmg)"/>
+  </g>
+  <path d="M6 26 21 12 43 12 58 26 32 57Z" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width=".9" stroke-linejoin="round"/>
+  <path d="M24 15.5 30 15.5 26.5 21Z" fill="#fff" opacity=".85"/><path d="M53 6Q53 11 58 11Q53 11 53 16Q53 11 48 11Q53 11 53 6Z" fill="#fff" opacity="1"/><path d="M11 11.4Q11 14 13.6 14Q11 14 11 16.6Q11 14 8.4 14Q11 14 11 11.4Z" fill="#fff" opacity="0.9"/></g>
+</svg>
